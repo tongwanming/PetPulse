@@ -1160,6 +1160,534 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
 
 export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
   {
+    "id": "Onboard_Click",
+    "module": "Onboarding",
+    "trigger": "导页继续按钮点击埋点。 /// /// - Parameter index: 当前点击时所在页索引（0-based）。 private func reportOnboardClick(for index: Int) { guard let params = …",
+    "location": "PetChat/Module/Guide/PCGuideVC.swift:477",
+    "params": "pageName, number",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Onboard_Show",
+    "module": "Onboarding",
+    "trigger": "// 上报引导页子页展示埋点。 /// /// - Parameter index: 当前展示页索引（0-based）。 private func reportOnboardShow(for index: Int) { guard let params = …",
+    "location": "PetChat/Module/Guide/PCGuideVC.swift:466",
+    "params": "pageName, number",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "onboarding_next_click",
+    "module": "Onboarding",
+    "trigger": "dTapStartButton), for: .touchUpInside) } /// 点击“开始魔法时刻” @objc private func didTapStartButton() { guard let selectedType else { re…",
+    "location": "PetChat/Module/Guide/PCSelectPetVC.swift:384",
+    "params": "petType",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Add_Pets_Click",
+    "module": "Pet Hub",
+    "trigger": "ottom.equalToSuperview() } } required init?(coder: NSCoder) { fatalError(\"init(coder:) has not been implemented\") } @objc private…",
+    "location": "PetChat/Module/PetHub/View/HubAddPetSection.swift:382",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Add_Pets_Success",
+    "module": "Pet Hub",
+    "trigger": "PCToastTool.show(PCLocal(str: \"common.success\"),duration: 1) { _ in PCDBManager.shared.getPetDataList { [weak self] records, _ in…",
+    "location": "PetChat/Module/PetHub/PCPetHubAddPetVC.swift:236",
+    "params": "Pet_Num",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Click_Create",
+    "module": "Pet Magic",
+    "trigger": "buttonTitle: PCLocal(str: \"alert.ok\") ) } } /// “开始创作”按钮事件，发起任务。 @objc private func handleMakeButtonTapped() { reportPetMagicLoad…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:1021",
+    "params": "resource_id, Resource_Name, Resource_Cover_URL, Resource_URL",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Click_Like",
+    "module": "Pet Magic",
+    "trigger": "mePlaybackAfterUserTemplateSwitch() } /// 上报 PetMagic 点赞/取消点赞事件。 /// /// - Parameter isLiked: 最新点赞状态。 func reportPetMagicLike(isL…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:1077",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Click_Like_Cancel",
+    "module": "Pet Magic",
+    "trigger": "} /// 上报 PetMagic 点赞/取消点赞事件。 /// /// - Parameter isLiked: 最新点赞状态。 func reportPetMagicLike(isLiked: Bool) { PCReport.report(withEv…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:1077",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Create_Click",
+    "module": "Pet Magic",
+    "trigger": "rce_Cover_URL\": dataModel.cover ?? \"\", \"Resource_URL\": dataModel.url ?? \"\", ] )) } func eventClickActive() { reportPetMagicLoadAg…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:919",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Detail_Page_Show",
+    "module": "Pet Magic",
+    "trigger": "o, list: [TemItemInfo]) { let detailVC = PCPetMagicDetailVC() detailVC.dataModel = selected detailVC.dataArr = list detailVC.mode…",
+    "location": "PetChat/Module/PetMagicNew/vc/PCPetMagicNewListVC.swift:1137",
+    "params": "resource_id, Resource_Name, Resource_Cover_URL, Resource_URL",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Enter_Album_Page",
+    "module": "Pet Magic",
+    "trigger": "ak self, weak pickerVC] in self?.handlePhotoPickerTaskCreated(presenter: pickerVC) } self.present(pickerVC, animated: true) PCRep…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:876, PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:907",
+    "params": "resource_id, Resource_Name, Resource_Cover_URL, Resource_URL",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Feedback_Click",
+    "module": "Pet Magic",
+    "trigger": "() )) startSharingContent(for: item) } /// 反馈按钮事件。 @objc private func handleFeedbackTapped() { guard let item = dataModel else { …",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:530",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Feedback_Click_Submit",
+    "module": "Pet Magic",
+    "trigger": "type: .other, key: PCAdjustEventID.petMagicFeedbackShow.rawValue, param: analyticsParams() )) } func reportSubmitClickEvent() { P…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicFeedbackVC.swift:643",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Feedback_Show",
+    "module": "Pet Magic",
+    "trigger": "ts.bottom = overlap + 24 self.view.layoutIfNeeded() } } } // MARK: - Analytics private extension PCPetMagicFeedbackVC { func repo…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicFeedbackVC.swift:635",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Magic_Share_Click",
+    "module": "Pet Magic",
+    "trigger": "wnloadState(resourceId: currentItem.id ?? \"\") } } /// 分享按钮事件。 @objc private func handleShareTapped() { guard let item = dataModel…",
+    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:519",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "pet_audio_click",
+    "module": "Pet Sounds",
+    "trigger": "} return sections[indexPath.section].items[indexPath.item] } /// 上报语音包点击埋点。 /// /// - Parameter item: 当前点击的语音包。 private func repo…",
+    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:998",
+    "params": "audioType, petType, voicePersonality, audioName",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Game_Card_Click",
+    "module": "Pet Sounds",
+    "trigger": "return \"fish_chase\" } } } /// 宠物游戏 V1.1.4 埋点封装。 enum PCPetGameAnalytics { /// 上报游戏卡片点击事件。 static func reportCardClick(gameID: Str…",
+    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:78",
+    "params": "gameID, lockStatus, freeTimesLeft",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Game_End",
+    "module": "Pet Sounds",
+    "trigger": "tGameStart.rawValue, param: [ PCAdjustEventParamKey.gameID.rawValue: gameID ])) } /// 上报游戏结束事件。 static func reportGameEnd(gameID:…",
+    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:94",
+    "params": "gameID",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Game_Guide_Show",
+    "module": "Pet Sounds",
+    "trigger": "meGuide = guideView guideView.onStart = onStart containerView.addSubview(guideView) guideView.snp.makeConstraints { make in make.…",
+    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:1356",
+    "params": "gameID",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Game_Setting_Save",
+    "module": "Pet Sounds",
+    "trigger": "djustEventParamKey.score.rawValue: max(0, score) ])) } /// 上报游戏设置保存事件。 static func reportSettingSave(gameID: String, targetCount:…",
+    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:103",
+    "params": "on, gameID, targetCount, speed, soundStatus",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Game_Start",
+    "module": "Pet Sounds",
+    "trigger": "PCAdjustEventParamKey.freeTimesLeft.rawValue: PCPetGameAccessManager.shared.analyticsFreeTimesLeft() ])) } /// 上报正式进入游戏事件。 static…",
+    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:87",
+    "params": "gameID",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Games_Page_Show",
+    "module": "Pet Sounds",
+    "trigger": "/// 上报宠物游戏列表展示事件，避免布局刷新导致重复上报。 private func reportGamePageShowIfNeeded() { guard selectedTab == .game, shouldReportGamePageShow e…",
+    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:981",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Sounds_Click",
+    "module": "Pet Sounds",
+    "trigger": "PCPetSoundsFreePlayManager.shared.consumeOnceAfterPlaySuccessIfNeeded() }) else { stopCurrentPlayback() return } let type = audio…",
+    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:917",
+    "params": "Type, name",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Analyzing_Sound_Fail",
+    "module": "Pet Talk",
+    "trigger": "Key.failReason.rawValue] = category.rawValue params[PCAdjustEventParamKey.time.rawValue] = elapsed if !domain.isEmpty { params[PC…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:35",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Analyzing_Sound_Success",
+    "module": "Pet Talk",
+    "trigger": "= analysisElapsedSeconds() successParam[PCAdjustEventParamKey.pageVersion.rawValue] = resultPageVersion.rawValue successParam.mer…",
+    "location": "PetChat/Module/PetTalk/PCVoiceRecordVC.swift:533",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Attract_Voice_Play",
+    "module": "Pet Talk",
+    "trigger": "djustEventID.petTalkVideoUploadResult.rawValue, param: param)) } /// 上报吸引声实际开始播放事件。 static func reportAttractVoicePlay(species: S…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:217",
+    "params": "species, voiceIDLower, quotaState, timesLower",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Cache_Recover_Show",
+    "module": "Pet Talk",
+    "trigger": "= nil) { var param: [String: Any] = [PCAdjustEventParamKey.cacheStatus.rawValue: cacheStatus] if let dialogAction { param[PCAdjus…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:229",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_History_Record_Click",
+    "module": "Pet Talk",
+    "trigger": "ite.rawValue: item.isFavorite ] if let sourceMediaType = item.sourceMediaType { param[PCAdjustEventParamKey.inputType.rawValue] =…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:142",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_History_Show",
+    "module": "Pet Talk",
+    "trigger": "PCReport.report(withEvent: Event(type: .other, key: PCAdjustEventID.petTalkHistoryRecordClick.rawValue, param: param)) } /// 上报历史…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:147",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Memory_Click",
+    "module": "Pet Talk",
+    "trigger": ".report(withEvent: Event(type: .other, key: PCAdjustEventID.petTalkHistoryShow.rawValue, param: [:])) } /// 上报 Memories 卡片点击事件。 s…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:152",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Memory_Refresh_Click",
+    "module": "Pet Talk",
+    "trigger": ".setMemoryExpanded(true, animated: true) } memoryView.onCollapse = { [weak self] in self?.setMemoryExpanded(false, animated: true…",
+    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:375",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Mode_Click",
+    "module": "Pet Talk",
+    "trigger": "case .catToHuman: return \"Cat_To_Human\" } } /// 上报 Pet Talk 人转宠物模式切换点击。 private func reportPetTalkModeClick(_ mode: HumanInputMod…",
+    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:2716",
+    "params": "translateDirection, mode",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Preview_Start_Analysis",
+    "module": "Pet Talk",
+    "trigger": "eIDLower.rawValue: voiceIDs.joined(separator: \",\"), ])) } /// 上报视频预览页开始分析事件，并区分普通预览与缓存恢复入口。 static func reportPreviewStartAnalysi…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:200",
+    "params": "translateDirection, uploadSource",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Record_End",
+    "module": "Pet Talk",
+    "trigger": "rection(for: changeType), ])) } /// 上报录像结束事件，包含结束原因、时长及录制期间播放过的声音编号。 static func reportVideoRecordEnd(changeType: ChangeType, rea…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:190",
+    "params": "translateDirection, endReason, recordDurationSeconds, voiceIDLower",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Result_Favorite_Click",
+    "module": "Pet Talk",
+    "trigger": ", PCAdjustEventParamKey.playType.rawValue: playType ])) } /// 上报结果收藏点击事件。 static func reportFavoriteClick(pageName: String, isFav…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:103, PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:121",
+    "params": "pageName, favoriteAction, translateDirection, inputType",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Result_Feedback_Click",
+    "module": "Pet Talk",
+    "trigger": "nt(type: .other, key: PCAdjustEventID.petTalkResultFavoriteClick.rawValue, param: param)) } /// 上报结果反馈点击事件。 static func reportFee…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:126",
+    "params": "feedbackType, translateDirection, inputType",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Text_Translate_Click",
+    "module": "Pet Talk",
+    "trigger": "ticsValue ] )) } /// 上报 Pet Talk 文字翻译按钮点击及校验结果。 private func reportPetTalkTextTranslateClick(textContent: String, validationResul…",
+    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:2728",
+    "params": "textLength, validationResult",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Talk_Video_Upload_Result",
+    "module": "Pet Talk",
+    "trigger": "Any] = [ PCAdjustEventParamKey.uploadResult.rawValue: succeeded ? \"success\" : \"fail\", ] if let failReason { param[PCAdjustEventPa…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:212",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Quick_Communication_Click",
+    "module": "Pet Talk",
+    "trigger": "alue, param: translationParameters(changeType, mode: mode))) } /// 记录快捷音频的播放资格判断，不依赖音频解码是否成功。 static func reportQuickClick(voiceI…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:50",
+    "params": "voice_id, species, click_result, subscribe",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Result_Feedback_Popup_Show",
+    "module": "Pet Talk",
+    "trigger": ".first(where: { $0.isKeyWindow }) } return UIApplication.shared.keyWindow } func reportShow(changeType: ChangeType, trigger: PCPe…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkResultFeedbackManager.swift:304",
+    "params": "translateDirection, showSource",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Result_Feedback_Submit",
+    "module": "Pet Talk",
+    "trigger": "// - submitResult: 服务端提交结果，取值为 `success` 或 `fail`。 func reportSubmit( submission: PCPetTalkResultFeedbackSubmission, changeType: …",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkResultFeedbackManager.swift:320, PetChat/Module/PetTalk/Manager/PCPetTalkResultFeedbackManager.swift:331",
+    "params": "translateDirection, feedbackContent, feedbackText, submitResult",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Stop_Recording",
+    "module": "Pet Talk",
+    "trigger": "atchQueue.main.async { #if DEBUG let startedAt = ProcessInfo.processInfo.systemUptime #endif if let eventRecordType, !eventRecord…",
+    "location": "PetChat/Module/PetTalk/View/PCPetTalkRecordingOverlayView.swift:346, PetChat/Module/PetTalk/View/PCPetTalkRecordingOverlayView.swift:350",
+    "params": "type",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Talk_Guide_Finish",
+    "module": "Pet Talk",
+    "trigger": "guard petVoiceCard.bounds.width > 0, petVoiceCard.bounds.height > 0 else { return false } return true } /// 完成首页引导后，记录本地状态并恢复顶部视频…",
+    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:1594",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Talk_Guide_Show",
+    "module": "Pet Talk",
+    "trigger": "ue return } shouldRetryTalkGuidePresentation = false attachGuideOverlayIfNeeded() guideContainerView().layoutIfNeeded() topVideoP…",
+    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:1500",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Tap_to_Record",
+    "module": "Pet Talk",
+    "trigger": "model.id = UUID().uuidString model.sourceText = text model.sourceMediaType = .text model.changeType = changeType model.createTime…",
+    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:1136, PetChat/Module/PetTalk/PCPetTalkNewVC.swift:2693",
+    "params": "type",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Translation_Result_Page_Show",
+    "module": "Pet Talk",
+    "trigger": "rection(for: changeType), PCAdjustEventParamKey.pageVersion.rawValue: resultPageVersion.rawValue ] resultPageParam.merge(vipState…",
+    "location": "PetChat/Module/PetTalk/PCVoiceRecordVC.swift:540",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Translation_Result_VideoPlay",
+    "module": "Pet Talk",
+    "trigger": "let albumCancel = \"album_cancel\" static let unknown = \"unknown\" } /// 上报翻译结果音色播放事件。 static func reportResultVoicePlay(voiceID: St…",
+    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:94",
+    "params": "voiceID, translateDirection, playType",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Album_Page_Next_Click",
+    "module": "Pet Thoughts",
+    "trigger": "esentation() self.present(pickerVC, animated: true) { viewModel.backAction = { [weak self, weak pickerVC] in guard let self else …",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1672",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "pet_thought_entrance_click",
+    "module": "Pet Thoughts",
+    "trigger": "} /// 统一处理导航栏右侧按钮点击：空态展示引导，有会话时进入编辑。 @objc private func handleRightButtonTapped() { switch rightButtonMode { case .guide: /// 埋点：…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:747",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Enter_Album_Page",
+    "module": "Pet Thoughts",
+    "trigger": "视频；在选择达到上限时给出专属提示文案。 viewModel.onSelectionLimitReached = { [weak pickerVC] in pickerVC?.view.makeToastText(PCLocal(str: \"petThoug…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1661",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Load_Again",
+    "module": "Pet Thoughts",
+    "trigger": "y.featurePetThoughts, resourceId: \"\", soundsName: \"\" )) return } pendingConsumeFreeUse = true } PCReport.report(withEvent: Event(…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:2429, PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:4675",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Load_Fail",
+    "module": "Pet Thoughts",
+    "trigger": "ID, elapsedSeconds: elapsedSeconds, emotion: petThoughtsAnalyticsEmotion(for: humanMessageID) ) param[PCAdjustEventParamKey.failR…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1122",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Load_Success",
+    "module": "Pet Thoughts",
+    "trigger": "View.reloadData() self.scrollToMessage(with: humanMessageID, at: .top, animated: true) self.scheduleConversationSave() PCReport.r…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:2242",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Mood_Date_Click",
+    "module": "Pet Thoughts",
+    "trigger": "oughtsMoodHistoryClick.rawValue, param: [:])) } /// 上报 Pet Thoughts 心情历史日期点击。 private func reportPetThoughtsMoodDateClick(entry: …",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1200",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Mood_History_Click",
+    "module": "Pet Thoughts",
+    "trigger": "leName), PCAdjustEventParamKey.failReason.rawValue: failReason ] )) } /// 上报 Pet Thoughts 心情历史入口点击。 private func reportPetThought…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1193",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Retry_Click",
+    "module": "Pet Thoughts",
+    "trigger": "tyleName.rawValue: normalizedThoughtStyleName(styleName)] )) } /// 上报 Pet Thoughts 失败卡重试点击。 private func reportPetThoughtsRetryCl…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1153",
+    "params": "styleName",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Save_Click",
+    "module": "Pet Thoughts",
+    "trigger": "ramKey.styleName.rawValue: normalizedThoughtStyleName(styleName)] )) } /// 上报 Pet Thoughts 保存点击。 private func reportPetThoughtsSa…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1162",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Share_Click",
+    "module": "Pet Thoughts",
+    "trigger": "k.rawValue, param: petThoughtsActionParam(at: index) )) } /// 上报 Pet Thoughts 分享点击。 private func reportPetThoughtsShareClick(at i…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1171",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Share_Image_Result",
+    "module": "Pet Thoughts",
+    "trigger": "hts 分享图生成结果。 private func reportPetThoughtsShareImageResult(at index: Int, result: String, failReason: String) { let context = pe…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1181",
+    "params": "styleName, result, qrURL, failReason",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Start_Load",
+    "module": "Pet Thoughts",
+    "trigger": "oughtStyleName.all : [primaryStyleName] let usageTimes = nextPetThoughtsUsageTimes() let mediaType = petThoughtsMediaType(for: mo…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1713",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Style_Unlock_Click",
+    "module": "Pet Thoughts",
+    "trigger": "m: message, text: text).first ?? \"\" } return \"\" } /// 上报 Pet Thoughts 风格解锁点击。 private func reportPetThoughtsStyleUnlockClick(styl…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1144",
+    "params": "styleName",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Pet_Thoughts_Upload_Photo_Click",
+    "module": "Pet Thoughts",
+    "trigger": "ontext: PCVIPSubShowEntryContext( iapEntry: PCVIPIAPEntry.featurePetThoughts, resourceId: \"\", soundsName: \"\" )) return } PCReport…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1650",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Thought_Detail_Click",
+    "module": "Pet Thoughts",
+    "trigger": "= globalIndexForVisibleRow(indexPath.row) guard allMessages.indices.contains(globalIndex) else { return } guard shouldShowAnalysi…",
+    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:2912",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Click_Bottom_Button",
+    "module": "主导航",
+    "trigger": "y = 0 tabBar.layer.shadowOffset = .zero tabBar.layer.shadowRadius = 0 tabBar.layer.shadowPath = nil } func handleTabDidSwitch(fro…",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:460",
+    "params": "type",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Main_Page_Show",
+    "module": "主导航",
+    "trigger": "isHomeVisible: isVisible, isPaywallPending: isPaywallPending, defaults: .standard) else { return } PCReport.report(withEvent: Eve…",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:582",
+    "params": "Country",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Page_Show",
+    "module": "主导航",
+    "trigger": "meter index: 当前展示 tab 的索引。 private func reportPageShow(for index: Int) { guard let pageName = pageShowName(for: index) else { ret…",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:592",
+    "params": "pageName, time",
+    "target": "Thinking/Firebase"
+  },
+  {
     "id": "AI_Health_Assistant_Consult_Click",
     "module": "公共能力",
     "trigger": "/// 上报症状填写页开始咨询点击。 static func reportConsult(draft: PCPetHealthDraft) { let description = draft.symptomDescription.trimmingCharac…",
@@ -1496,166 +2024,6 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "target": "Thinking/Firebase"
   },
   {
-    "id": "animation_timeout",
-    "module": "订阅",
-    "trigger": "tExposure < 24 * 60 * 60 } /// 上报订阅优惠弹窗动画加载失败。 /// /// - Parameter reason: 失败原因，字段值与飞书埋点表保持一致。 func reportSubOfferPopupAnimationT…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2439",
-    "params": "failReason",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Restore_Click",
-    "module": "订阅",
-    "trigger": "get.pcUsePortraitPresentation() present(target, animated: true) } /// 恢复购买。 func restoreVIP(placement: String? = nil) { guard beg…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:824",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Restore_Fail",
-    "module": "订阅",
-    "trigger": "eport.report(withEvent: Event(type: .other, key: PCAdjustEventID.restoreSuccess.rawValue)) PCToastTool.show(PCLocal(str: \"vip.res…",
-    "location": "PetChat/Module/VIP/VC/PCVIPAViewController.swift:490, PetChat/Module/VIP/VC/PCVIPBViewController.swift:411, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:532, PetChat/Module/VIP/VC/PCVIPDViewController.swift:456",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Restore_Success",
-    "module": "订阅",
-    "trigger": "geWithFailureToastIfNeeded() { return } PCToastTool.showError(message) } } override func vipDidCompleteRestore(success: Bool, mes…",
-    "location": "PetChat/Module/VIP/VC/PCVIPAViewController.swift:485, PetChat/Module/VIP/VC/PCVIPBViewController.swift:406, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:527, PetChat/Module/VIP/VC/PCVIPDViewController.swift:452",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Sub_Agree_Close",
-    "module": "订阅",
-    "trigger": "mentConfirmButton.alpha = agreementState.isConfirmed ? 1 : 0.4 } @objc private func close() { dismissAnimation { [weak self] in g…",
-    "location": "PetChat/Module/VIP/VC/PCAgreementPopupViewController.swift:265, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:415",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Sub_Agree_Show",
-    "module": "订阅",
-    "trigger": "et self else { return } agreementView?.setSelected(true) self.performPaywallPurchase(productID: confirmedProductID) } guard didPr…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:780, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:332, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:386",
-    "params": "-",
-    "target": "Thinking/Firebase + Adjust"
-  },
-  {
-    "id": "Sub_Agree_Success",
-    "module": "订阅",
-    "trigger": "} @objc private func buttonClick() { guard agreementState.isConfirmed else { return } dismissAnimation { [weak self] in guard let…",
-    "location": "PetChat/Module/VIP/VC/PCAgreementPopupViewController.swift:243, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:261, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:339, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:392",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Sub_Click",
-    "module": "订阅",
-    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2598, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:788, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:324",
-    "params": "-",
-    "target": "Thinking/Firebase + Adjust"
-  },
-  {
-    "id": "Sub_Close",
-    "module": "订阅",
-    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2640",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Sub_Show",
-    "module": "订阅",
-    "trigger": "o: &param) appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &par…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:3003, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:607",
-    "params": "-",
-    "target": "Thinking/Firebase + Adjust"
-  },
-  {
-    "id": "Sub_Success",
-    "module": "订阅",
-    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2675",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Click_Bottom_Button",
-    "module": "主导航",
-    "trigger": "y = 0 tabBar.layer.shadowOffset = .zero tabBar.layer.shadowRadius = 0 tabBar.layer.shadowPath = nil } func handleTabDidSwitch(fro…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:460",
-    "params": "type",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Main_Page_Show",
-    "module": "主导航",
-    "trigger": "isHomeVisible: isVisible, isPaywallPending: isPaywallPending, defaults: .standard) else { return } PCReport.report(withEvent: Eve…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:582",
-    "params": "Country",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Page_Show",
-    "module": "主导航",
-    "trigger": "meter index: 当前展示 tab 的索引。 private func reportPageShow(for index: Int) { guard let pageName = pageShowName(for: index) else { ret…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:592",
-    "params": "pageName, time",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Adjust_Check_Start",
-    "module": "归因",
-    "trigger": "Finished: @escaping (PCAttributionInitialWindowResult) -> Void, onResolved: ((PCAttributionResolution) -> Void)? = nil ) { attrib…",
-    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:491",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Adjust_Get_Promote",
-    "module": "归因",
-    "trigger": "passTime: Int? = nil) { guard attribution.isPaidUser else { return } guard !UserDefaults.standard.bool(forKey: StorageKey.promote…",
-    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1074",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Adjust_Get_Promote_Final",
-    "module": "归因",
-    "trigger": "{ return } var params = promoteParams(from: attribution) params[PCAdjustEventParamKey.attributionSource.rawValue] = finalPromoteS…",
-    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1100",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Adjust_Get_Promote_Server",
-    "module": "归因",
-    "trigger": "tServerAttribution) { guard attribution.isPaidUser else { return } guard !UserDefaults.standard.bool(forKey: StorageKey.promoteSe…",
-    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1086",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Adjust_Get_Success",
-    "module": "归因",
-    "trigger": "ypeNames.contains(eventName) == false if shouldReportType { reportedSDKAttributionTypeNames.insert(eventName) } } if shouldReport…",
-    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1131",
-    "params": "passTime, adNetwork, campaign",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Adjust_Init",
-    "module": "归因",
-    "trigger": "se) } } func registerSDK() { if register { return } register = true configOECallBackParam() Adjust.initSdk(adjustConfig) PCReport…",
-    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:454",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
     "id": "Loading_Show",
     "module": "启动",
     "trigger": "ert.addAction(retryAction) present(alert, animated: true) } override func viewDidAppear(_ animated: Bool) { super.viewDidAppear(a…",
@@ -1684,14 +2052,6 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "module": "启动",
     "trigger": "ri(with: ConstantURL.loadServerURL()) } } @objc private func handleAgree() { PCOnboardingManager.hasAcceptedAgreement = true dele…",
     "location": "PetChat/Module/Launch/PCAgreementVC.swift:171",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Use_Parametert_Fail",
-    "module": "远端配置",
-    "trigger": "ParamKey.time.rawValue: seconds] let eventKey: String if let failureReason { param[PCAdjustEventParamKey.platform.rawValue] = pla…",
-    "location": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:253",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -2672,506 +3032,146 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Onboard_Click",
-    "module": "Onboarding",
-    "trigger": "导页继续按钮点击埋点。 /// /// - Parameter index: 当前点击时所在页索引（0-based）。 private func reportOnboardClick(for index: Int) { guard let params = …",
-    "location": "PetChat/Module/Guide/PCGuideVC.swift:477",
-    "params": "pageName, number",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Onboard_Show",
-    "module": "Onboarding",
-    "trigger": "// 上报引导页子页展示埋点。 /// /// - Parameter index: 当前展示页索引（0-based）。 private func reportOnboardShow(for index: Int) { guard let params = …",
-    "location": "PetChat/Module/Guide/PCGuideVC.swift:466",
-    "params": "pageName, number",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "onboarding_next_click",
-    "module": "Onboarding",
-    "trigger": "dTapStartButton), for: .touchUpInside) } /// 点击“开始魔法时刻” @objc private func didTapStartButton() { guard let selectedType else { re…",
-    "location": "PetChat/Module/Guide/PCSelectPetVC.swift:384",
-    "params": "petType",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Add_Pets_Click",
-    "module": "Pet Hub",
-    "trigger": "ottom.equalToSuperview() } } required init?(coder: NSCoder) { fatalError(\"init(coder:) has not been implemented\") } @objc private…",
-    "location": "PetChat/Module/PetHub/View/HubAddPetSection.swift:382",
+    "id": "Adjust_Check_Start",
+    "module": "归因",
+    "trigger": "Finished: @escaping (PCAttributionInitialWindowResult) -> Void, onResolved: ((PCAttributionResolution) -> Void)? = nil ) { attrib…",
+    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:491",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Add_Pets_Success",
-    "module": "Pet Hub",
-    "trigger": "PCToastTool.show(PCLocal(str: \"common.success\"),duration: 1) { _ in PCDBManager.shared.getPetDataList { [weak self] records, _ in…",
-    "location": "PetChat/Module/PetHub/PCPetHubAddPetVC.swift:236",
-    "params": "Pet_Num",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Magic_Click_Create",
-    "module": "Pet Magic",
-    "trigger": "buttonTitle: PCLocal(str: \"alert.ok\") ) } } /// “开始创作”按钮事件，发起任务。 @objc private func handleMakeButtonTapped() { reportPetMagicLoad…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:1021",
-    "params": "resource_id, Resource_Name, Resource_Cover_URL, Resource_URL",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Magic_Click_Like",
-    "module": "Pet Magic",
-    "trigger": "mePlaybackAfterUserTemplateSwitch() } /// 上报 PetMagic 点赞/取消点赞事件。 /// /// - Parameter isLiked: 最新点赞状态。 func reportPetMagicLike(isL…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:1077",
+    "id": "Adjust_Get_Promote",
+    "module": "归因",
+    "trigger": "passTime: Int? = nil) { guard attribution.isPaidUser else { return } guard !UserDefaults.standard.bool(forKey: StorageKey.promote…",
+    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1074",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Click_Like_Cancel",
-    "module": "Pet Magic",
-    "trigger": "} /// 上报 PetMagic 点赞/取消点赞事件。 /// /// - Parameter isLiked: 最新点赞状态。 func reportPetMagicLike(isLiked: Bool) { PCReport.report(withEv…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:1077",
+    "id": "Adjust_Get_Promote_Final",
+    "module": "归因",
+    "trigger": "{ return } var params = promoteParams(from: attribution) params[PCAdjustEventParamKey.attributionSource.rawValue] = finalPromoteS…",
+    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1100",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Create_Click",
-    "module": "Pet Magic",
-    "trigger": "rce_Cover_URL\": dataModel.cover ?? \"\", \"Resource_URL\": dataModel.url ?? \"\", ] )) } func eventClickActive() { reportPetMagicLoadAg…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:919",
+    "id": "Adjust_Get_Promote_Server",
+    "module": "归因",
+    "trigger": "tServerAttribution) { guard attribution.isPaidUser else { return } guard !UserDefaults.standard.bool(forKey: StorageKey.promoteSe…",
+    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1086",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Detail_Page_Show",
-    "module": "Pet Magic",
-    "trigger": "o, list: [TemItemInfo]) { let detailVC = PCPetMagicDetailVC() detailVC.dataModel = selected detailVC.dataArr = list detailVC.mode…",
-    "location": "PetChat/Module/PetMagicNew/vc/PCPetMagicNewListVC.swift:1137",
-    "params": "resource_id, Resource_Name, Resource_Cover_URL, Resource_URL",
+    "id": "Adjust_Get_Success",
+    "module": "归因",
+    "trigger": "ypeNames.contains(eventName) == false if shouldReportType { reportedSDKAttributionTypeNames.insert(eventName) } } if shouldReport…",
+    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:1131",
+    "params": "passTime, adNetwork, campaign",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Enter_Album_Page",
-    "module": "Pet Magic",
-    "trigger": "ak self, weak pickerVC] in self?.handlePhotoPickerTaskCreated(presenter: pickerVC) } self.present(pickerVC, animated: true) PCRep…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:876, PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:907",
-    "params": "resource_id, Resource_Name, Resource_Cover_URL, Resource_URL",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Magic_Feedback_Click",
-    "module": "Pet Magic",
-    "trigger": "() )) startSharingContent(for: item) } /// 反馈按钮事件。 @objc private func handleFeedbackTapped() { guard let item = dataModel else { …",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:530",
+    "id": "Adjust_Init",
+    "module": "归因",
+    "trigger": "se) } } func registerSDK() { if register { return } register = true configOECallBackParam() Adjust.initSdk(adjustConfig) PCReport…",
+    "location": "PetChat/Common/Managers/AdjustManager/AdjustManager.swift:454",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Feedback_Click_Submit",
-    "module": "Pet Magic",
-    "trigger": "type: .other, key: PCAdjustEventID.petMagicFeedbackShow.rawValue, param: analyticsParams() )) } func reportSubmitClickEvent() { P…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicFeedbackVC.swift:643",
+    "id": "animation_timeout",
+    "module": "订阅",
+    "trigger": "tExposure < 24 * 60 * 60 } /// 上报订阅优惠弹窗动画加载失败。 /// /// - Parameter reason: 失败原因，字段值与飞书埋点表保持一致。 func reportSubOfferPopupAnimationT…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2439",
+    "params": "failReason",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Restore_Click",
+    "module": "订阅",
+    "trigger": "get.pcUsePortraitPresentation() present(target, animated: true) } /// 恢复购买。 func restoreVIP(placement: String? = nil) { guard beg…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:824",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Feedback_Show",
-    "module": "Pet Magic",
-    "trigger": "ts.bottom = overlap + 24 self.view.layoutIfNeeded() } } } // MARK: - Analytics private extension PCPetMagicFeedbackVC { func repo…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicFeedbackVC.swift:635",
+    "id": "Restore_Fail",
+    "module": "订阅",
+    "trigger": "eport.report(withEvent: Event(type: .other, key: PCAdjustEventID.restoreSuccess.rawValue)) PCToastTool.show(PCLocal(str: \"vip.res…",
+    "location": "PetChat/Module/VIP/VC/PCVIPAViewController.swift:490, PetChat/Module/VIP/VC/PCVIPBViewController.swift:411, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:532, PetChat/Module/VIP/VC/PCVIPDViewController.swift:456",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Magic_Share_Click",
-    "module": "Pet Magic",
-    "trigger": "wnloadState(resourceId: currentItem.id ?? \"\") } } /// 分享按钮事件。 @objc private func handleShareTapped() { guard let item = dataModel…",
-    "location": "PetChat/Module/PetMagic/PCPetMagicDetailVC.swift:519",
+    "id": "Restore_Success",
+    "module": "订阅",
+    "trigger": "geWithFailureToastIfNeeded() { return } PCToastTool.showError(message) } } override func vipDidCompleteRestore(success: Bool, mes…",
+    "location": "PetChat/Module/VIP/VC/PCVIPAViewController.swift:485, PetChat/Module/VIP/VC/PCVIPBViewController.swift:406, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:527, PetChat/Module/VIP/VC/PCVIPDViewController.swift:452",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "pet_audio_click",
-    "module": "Pet Sounds",
-    "trigger": "} return sections[indexPath.section].items[indexPath.item] } /// 上报语音包点击埋点。 /// /// - Parameter item: 当前点击的语音包。 private func repo…",
-    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:998",
-    "params": "audioType, petType, voicePersonality, audioName",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Game_Card_Click",
-    "module": "Pet Sounds",
-    "trigger": "return \"fish_chase\" } } } /// 宠物游戏 V1.1.4 埋点封装。 enum PCPetGameAnalytics { /// 上报游戏卡片点击事件。 static func reportCardClick(gameID: Str…",
-    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:78",
-    "params": "gameID, lockStatus, freeTimesLeft",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Game_End",
-    "module": "Pet Sounds",
-    "trigger": "tGameStart.rawValue, param: [ PCAdjustEventParamKey.gameID.rawValue: gameID ])) } /// 上报游戏结束事件。 static func reportGameEnd(gameID:…",
-    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:94",
-    "params": "gameID",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Game_Guide_Show",
-    "module": "Pet Sounds",
-    "trigger": "meGuide = guideView guideView.onStart = onStart containerView.addSubview(guideView) guideView.snp.makeConstraints { make in make.…",
-    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:1356",
-    "params": "gameID",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Game_Setting_Save",
-    "module": "Pet Sounds",
-    "trigger": "djustEventParamKey.score.rawValue: max(0, score) ])) } /// 上报游戏设置保存事件。 static func reportSettingSave(gameID: String, targetCount:…",
-    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:103",
-    "params": "on, gameID, targetCount, speed, soundStatus",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Game_Start",
-    "module": "Pet Sounds",
-    "trigger": "PCAdjustEventParamKey.freeTimesLeft.rawValue: PCPetGameAccessManager.shared.analyticsFreeTimesLeft() ])) } /// 上报正式进入游戏事件。 static…",
-    "location": "PetChat/Module/PetSounds/Manager/PCPetGameAccessManager.swift:87",
-    "params": "gameID",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Games_Page_Show",
-    "module": "Pet Sounds",
-    "trigger": "/// 上报宠物游戏列表展示事件，避免布局刷新导致重复上报。 private func reportGamePageShowIfNeeded() { guard selectedTab == .game, shouldReportGamePageShow e…",
-    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:981",
+    "id": "Sub_Agree_Close",
+    "module": "订阅",
+    "trigger": "mentConfirmButton.alpha = agreementState.isConfirmed ? 1 : 0.4 } @objc private func close() { dismissAnimation { [weak self] in g…",
+    "location": "PetChat/Module/VIP/VC/PCAgreementPopupViewController.swift:265, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:415",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Sounds_Click",
-    "module": "Pet Sounds",
-    "trigger": "PCPetSoundsFreePlayManager.shared.consumeOnceAfterPlaySuccessIfNeeded() }) else { stopCurrentPlayback() return } let type = audio…",
-    "location": "PetChat/Module/PetSounds/PCPetSoundsVC.swift:917",
-    "params": "Type, name",
-    "target": "Thinking/Firebase"
+    "id": "Sub_Agree_Show",
+    "module": "订阅",
+    "trigger": "et self else { return } agreementView?.setSelected(true) self.performPaywallPurchase(productID: confirmedProductID) } guard didPr…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:780, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:332, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:386",
+    "params": "-",
+    "target": "Thinking/Firebase + Adjust"
   },
   {
-    "id": "Analyzing_Sound_Fail",
-    "module": "Pet Talk",
-    "trigger": "Key.failReason.rawValue] = category.rawValue params[PCAdjustEventParamKey.time.rawValue] = elapsed if !domain.isEmpty { params[PC…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:35",
+    "id": "Sub_Agree_Success",
+    "module": "订阅",
+    "trigger": "} @objc private func buttonClick() { guard agreementState.isConfirmed else { return } dismissAnimation { [weak self] in guard let…",
+    "location": "PetChat/Module/VIP/VC/PCAgreementPopupViewController.swift:243, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:261, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:339, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:392",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Analyzing_Sound_Success",
-    "module": "Pet Talk",
-    "trigger": "= analysisElapsedSeconds() successParam[PCAdjustEventParamKey.pageVersion.rawValue] = resultPageVersion.rawValue successParam.mer…",
-    "location": "PetChat/Module/PetTalk/PCVoiceRecordVC.swift:533",
+    "id": "Sub_Click",
+    "module": "订阅",
+    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2598, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:788, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:324",
+    "params": "-",
+    "target": "Thinking/Firebase + Adjust"
+  },
+  {
+    "id": "Sub_Close",
+    "module": "订阅",
+    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2640",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Talk_Attract_Voice_Play",
-    "module": "Pet Talk",
-    "trigger": "djustEventID.petTalkVideoUploadResult.rawValue, param: param)) } /// 上报吸引声实际开始播放事件。 static func reportAttractVoicePlay(species: S…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:217",
-    "params": "species, voiceIDLower, quotaState, timesLower",
-    "target": "Thinking/Firebase"
+    "id": "Sub_Show",
+    "module": "订阅",
+    "trigger": "o: &param) appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &par…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:3003, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:607",
+    "params": "-",
+    "target": "Thinking/Firebase + Adjust"
   },
   {
-    "id": "Pet_Talk_Cache_Recover_Show",
-    "module": "Pet Talk",
-    "trigger": "= nil) { var param: [String: Any] = [PCAdjustEventParamKey.cacheStatus.rawValue: cacheStatus] if let dialogAction { param[PCAdjus…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:229",
+    "id": "Sub_Success",
+    "module": "订阅",
+    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2675",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Pet_Talk_History_Record_Click",
-    "module": "Pet Talk",
-    "trigger": "ite.rawValue: item.isFavorite ] if let sourceMediaType = item.sourceMediaType { param[PCAdjustEventParamKey.inputType.rawValue] =…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:142",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_History_Show",
-    "module": "Pet Talk",
-    "trigger": "PCReport.report(withEvent: Event(type: .other, key: PCAdjustEventID.petTalkHistoryRecordClick.rawValue, param: param)) } /// 上报历史…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:147",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Memory_Click",
-    "module": "Pet Talk",
-    "trigger": ".report(withEvent: Event(type: .other, key: PCAdjustEventID.petTalkHistoryShow.rawValue, param: [:])) } /// 上报 Memories 卡片点击事件。 s…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:152",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Memory_Refresh_Click",
-    "module": "Pet Talk",
-    "trigger": ".setMemoryExpanded(true, animated: true) } memoryView.onCollapse = { [weak self] in self?.setMemoryExpanded(false, animated: true…",
-    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:375",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Mode_Click",
-    "module": "Pet Talk",
-    "trigger": "case .catToHuman: return \"Cat_To_Human\" } } /// 上报 Pet Talk 人转宠物模式切换点击。 private func reportPetTalkModeClick(_ mode: HumanInputMod…",
-    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:2716",
-    "params": "translateDirection, mode",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Preview_Start_Analysis",
-    "module": "Pet Talk",
-    "trigger": "eIDLower.rawValue: voiceIDs.joined(separator: \",\"), ])) } /// 上报视频预览页开始分析事件，并区分普通预览与缓存恢复入口。 static func reportPreviewStartAnalysi…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:200",
-    "params": "translateDirection, uploadSource",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Record_End",
-    "module": "Pet Talk",
-    "trigger": "rection(for: changeType), ])) } /// 上报录像结束事件，包含结束原因、时长及录制期间播放过的声音编号。 static func reportVideoRecordEnd(changeType: ChangeType, rea…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:190",
-    "params": "translateDirection, endReason, recordDurationSeconds, voiceIDLower",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Result_Favorite_Click",
-    "module": "Pet Talk",
-    "trigger": ", PCAdjustEventParamKey.playType.rawValue: playType ])) } /// 上报结果收藏点击事件。 static func reportFavoriteClick(pageName: String, isFav…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:103, PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:121",
-    "params": "pageName, favoriteAction, translateDirection, inputType",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Result_Feedback_Click",
-    "module": "Pet Talk",
-    "trigger": "nt(type: .other, key: PCAdjustEventID.petTalkResultFavoriteClick.rawValue, param: param)) } /// 上报结果反馈点击事件。 static func reportFee…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:126",
-    "params": "feedbackType, translateDirection, inputType",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Text_Translate_Click",
-    "module": "Pet Talk",
-    "trigger": "ticsValue ] )) } /// 上报 Pet Talk 文字翻译按钮点击及校验结果。 private func reportPetTalkTextTranslateClick(textContent: String, validationResul…",
-    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:2728",
-    "params": "textLength, validationResult",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Talk_Video_Upload_Result",
-    "module": "Pet Talk",
-    "trigger": "Any] = [ PCAdjustEventParamKey.uploadResult.rawValue: succeeded ? \"success\" : \"fail\", ] if let failReason { param[PCAdjustEventPa…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:212",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Quick_Communication_Click",
-    "module": "Pet Talk",
-    "trigger": "alue, param: translationParameters(changeType, mode: mode))) } /// 记录快捷音频的播放资格判断，不依赖音频解码是否成功。 static func reportQuickClick(voiceI…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:50",
-    "params": "voice_id, species, click_result, subscribe",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Result_Feedback_Popup_Show",
-    "module": "Pet Talk",
-    "trigger": ".first(where: { $0.isKeyWindow }) } return UIApplication.shared.keyWindow } func reportShow(changeType: ChangeType, trigger: PCPe…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkResultFeedbackManager.swift:304",
-    "params": "translateDirection, showSource",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Result_Feedback_Submit",
-    "module": "Pet Talk",
-    "trigger": "// - submitResult: 服务端提交结果，取值为 `success` 或 `fail`。 func reportSubmit( submission: PCPetTalkResultFeedbackSubmission, changeType: …",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkResultFeedbackManager.swift:320, PetChat/Module/PetTalk/Manager/PCPetTalkResultFeedbackManager.swift:331",
-    "params": "translateDirection, feedbackContent, feedbackText, submitResult",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Stop_Recording",
-    "module": "Pet Talk",
-    "trigger": "atchQueue.main.async { #if DEBUG let startedAt = ProcessInfo.processInfo.systemUptime #endif if let eventRecordType, !eventRecord…",
-    "location": "PetChat/Module/PetTalk/View/PCPetTalkRecordingOverlayView.swift:346, PetChat/Module/PetTalk/View/PCPetTalkRecordingOverlayView.swift:350",
-    "params": "type",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Talk_Guide_Finish",
-    "module": "Pet Talk",
-    "trigger": "guard petVoiceCard.bounds.width > 0, petVoiceCard.bounds.height > 0 else { return false } return true } /// 完成首页引导后，记录本地状态并恢复顶部视频…",
-    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:1594",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Talk_Guide_Show",
-    "module": "Pet Talk",
-    "trigger": "ue return } shouldRetryTalkGuidePresentation = false attachGuideOverlayIfNeeded() guideContainerView().layoutIfNeeded() topVideoP…",
-    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:1500",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Tap_to_Record",
-    "module": "Pet Talk",
-    "trigger": "model.id = UUID().uuidString model.sourceText = text model.sourceMediaType = .text model.changeType = changeType model.createTime…",
-    "location": "PetChat/Module/PetTalk/PCPetTalkNewVC.swift:1136, PetChat/Module/PetTalk/PCPetTalkNewVC.swift:2693",
-    "params": "type",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Translation_Result_Page_Show",
-    "module": "Pet Talk",
-    "trigger": "rection(for: changeType), PCAdjustEventParamKey.pageVersion.rawValue: resultPageVersion.rawValue ] resultPageParam.merge(vipState…",
-    "location": "PetChat/Module/PetTalk/PCVoiceRecordVC.swift:540",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Translation_Result_VideoPlay",
-    "module": "Pet Talk",
-    "trigger": "let albumCancel = \"album_cancel\" static let unknown = \"unknown\" } /// 上报翻译结果音色播放事件。 static func reportResultVoicePlay(voiceID: St…",
-    "location": "PetChat/Module/PetTalk/Manager/PCPetTalkAnalytics.swift:94",
-    "params": "voiceID, translateDirection, playType",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Album_Page_Next_Click",
-    "module": "Pet Thoughts",
-    "trigger": "esentation() self.present(pickerVC, animated: true) { viewModel.backAction = { [weak self, weak pickerVC] in guard let self else …",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1672",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "pet_thought_entrance_click",
-    "module": "Pet Thoughts",
-    "trigger": "} /// 统一处理导航栏右侧按钮点击：空态展示引导，有会话时进入编辑。 @objc private func handleRightButtonTapped() { switch rightButtonMode { case .guide: /// 埋点：…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:747",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Enter_Album_Page",
-    "module": "Pet Thoughts",
-    "trigger": "视频；在选择达到上限时给出专属提示文案。 viewModel.onSelectionLimitReached = { [weak pickerVC] in pickerVC?.view.makeToastText(PCLocal(str: \"petThoug…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1661",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Load_Again",
-    "module": "Pet Thoughts",
-    "trigger": "y.featurePetThoughts, resourceId: \"\", soundsName: \"\" )) return } pendingConsumeFreeUse = true } PCReport.report(withEvent: Event(…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:2429, PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:4675",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Load_Fail",
-    "module": "Pet Thoughts",
-    "trigger": "ID, elapsedSeconds: elapsedSeconds, emotion: petThoughtsAnalyticsEmotion(for: humanMessageID) ) param[PCAdjustEventParamKey.failR…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1122",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Load_Success",
-    "module": "Pet Thoughts",
-    "trigger": "View.reloadData() self.scrollToMessage(with: humanMessageID, at: .top, animated: true) self.scheduleConversationSave() PCReport.r…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:2242",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Mood_Date_Click",
-    "module": "Pet Thoughts",
-    "trigger": "oughtsMoodHistoryClick.rawValue, param: [:])) } /// 上报 Pet Thoughts 心情历史日期点击。 private func reportPetThoughtsMoodDateClick(entry: …",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1200",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Mood_History_Click",
-    "module": "Pet Thoughts",
-    "trigger": "leName), PCAdjustEventParamKey.failReason.rawValue: failReason ] )) } /// 上报 Pet Thoughts 心情历史入口点击。 private func reportPetThought…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1193",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Retry_Click",
-    "module": "Pet Thoughts",
-    "trigger": "tyleName.rawValue: normalizedThoughtStyleName(styleName)] )) } /// 上报 Pet Thoughts 失败卡重试点击。 private func reportPetThoughtsRetryCl…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1153",
-    "params": "styleName",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Save_Click",
-    "module": "Pet Thoughts",
-    "trigger": "ramKey.styleName.rawValue: normalizedThoughtStyleName(styleName)] )) } /// 上报 Pet Thoughts 保存点击。 private func reportPetThoughtsSa…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1162",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Share_Click",
-    "module": "Pet Thoughts",
-    "trigger": "k.rawValue, param: petThoughtsActionParam(at: index) )) } /// 上报 Pet Thoughts 分享点击。 private func reportPetThoughtsShareClick(at i…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1171",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Share_Image_Result",
-    "module": "Pet Thoughts",
-    "trigger": "hts 分享图生成结果。 private func reportPetThoughtsShareImageResult(at index: Int, result: String, failReason: String) { let context = pe…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1181",
-    "params": "styleName, result, qrURL, failReason",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Start_Load",
-    "module": "Pet Thoughts",
-    "trigger": "oughtStyleName.all : [primaryStyleName] let usageTimes = nextPetThoughtsUsageTimes() let mediaType = petThoughtsMediaType(for: mo…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1713",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Style_Unlock_Click",
-    "module": "Pet Thoughts",
-    "trigger": "m: message, text: text).first ?? \"\" } return \"\" } /// 上报 Pet Thoughts 风格解锁点击。 private func reportPetThoughtsStyleUnlockClick(styl…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1144",
-    "params": "styleName",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Pet_Thoughts_Upload_Photo_Click",
-    "module": "Pet Thoughts",
-    "trigger": "ontext: PCVIPSubShowEntryContext( iapEntry: PCVIPIAPEntry.featurePetThoughts, resourceId: \"\", soundsName: \"\" )) return } PCReport…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:1650",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Thought_Detail_Click",
-    "module": "Pet Thoughts",
-    "trigger": "= globalIndexForVisibleRow(indexPath.row) guard allMessages.indices.contains(globalIndex) else { return } guard shouldShowAnalysi…",
-    "location": "PetChat/Module/PetThoughts/PCPetThoughtsVC.swift:2912",
+    "id": "Use_Parametert_Fail",
+    "module": "远端配置",
+    "trigger": "ParamKey.time.rawValue: seconds] let eventKey: String if let failureReason { param[PCAdjustEventParamKey.platform.rawValue] = pla…",
+    "location": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:253",
     "params": "-",
     "target": "Thinking/Firebase"
   }
