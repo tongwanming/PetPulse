@@ -1,10 +1,10 @@
 export const petChatSyncInfo = {
   "sourceRoot": "/Users/xiaomao822/Desktop/git/petchat/PetChat",
   "branch": "dev_1.2.1",
-  "commit": "ad50b5cc88630ce51fc647c6afb162cbd72b7f2f",
-  "shortCommit": "ad50b5c",
-  "subject": "merge:将 1.2.0 已发布的修复同步到 1.2.1",
-  "committedAt": "2026-12-14 11:34:11 +0800",
-  "syncedAt": "2026-12-14T03:34:12.349Z",
+  "commit": "6a2be14199c72332cdd830bf2b790574d9eb40e6",
+  "shortCommit": "6a2be14",
+  "subject": "fix:修改版本号",
+  "committedAt": "2026-12-14 11:40:44 +0800",
+  "syncedAt": "2026-12-14T03:40:45.422Z",
   "hasUncommittedChanges": false
 } as const;
