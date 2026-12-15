@@ -33,7 +33,7 @@ export const petChatStats = [
   },
   {
     "label": "SDK/能力集成",
-    "value": "40"
+    "value": "45"
   },
   {
     "label": "埋点事件",
@@ -547,7 +547,7 @@ export const petChatSdkMindMap: MindMapNode = {
     {
       "id": "-",
       "title": "基础库",
-      "summary": "扫描到 7 个 Pod：RxSwift、RxCocoa、VVCatUI、SSZipArchive、FBSDKCoreKit、LookinServer、LookDebugBridge。",
+      "summary": "扫描到 11 个 Pod：RxSwift、RxCocoa、VVCatUI、SSZipArchive、Google-Mobile-Ads-SDK、GoogleUserMessagingPlatform、GoogleMobileAdsMediationMintegral、GoogleMobileAdsMediationPangle、FBSDKCoreKit、LookinServer、LookDebugBridge。",
       "source": "Podfile",
       "children": [
         {
@@ -575,6 +575,30 @@ export const petChatSdkMindMap: MindMapNode = {
           "source": "Podfile:37"
         },
         {
+          "id": "google-mobile-ads-sdk",
+          "title": "Google-Mobile-Ads-SDK ~> 12.14",
+          "summary": "由 Podfile 声明集成。",
+          "source": "Podfile:45"
+        },
+        {
+          "id": "googleusermessagingplatform",
+          "title": "GoogleUserMessagingPlatform",
+          "summary": "由 Podfile 声明集成。",
+          "source": "Podfile:46"
+        },
+        {
+          "id": "googlemobileadsmediationmintegral",
+          "title": "GoogleMobileAdsMediationMintegral",
+          "summary": "由 Podfile 声明集成。",
+          "source": "Podfile:48"
+        },
+        {
+          "id": "googlemobileadsmediationpangle",
+          "title": "GoogleMobileAdsMediationPangle",
+          "summary": "由 Podfile 声明集成。",
+          "source": "Podfile:49"
+        },
+        {
           "id": "fbsdkcorekit",
           "title": "FBSDKCoreKit",
           "summary": "在业务源码中检测到 import 或调用入口。",
@@ -584,7 +608,7 @@ export const petChatSdkMindMap: MindMapNode = {
           "id": "lookinserver",
           "title": "LookinServer",
           "summary": "由 Podfile 声明集成。",
-          "source": "Podfile:55"
+          "source": "Podfile:60"
         },
         {
           "id": "lookdebugbridge",
@@ -722,7 +746,7 @@ export const petChatSdkMindMap: MindMapNode = {
           "id": "protobuf",
           "title": "Protobuf",
           "summary": "由 Podfile 声明集成。",
-          "source": "Podfile:49"
+          "source": "Podfile:54"
         }
       ]
     },
@@ -749,7 +773,7 @@ export const petChatSdkMindMap: MindMapNode = {
     {
       "id": "-",
       "title": "埋点、远端配置与归因",
-      "summary": "扫描到 13 个 Pod：CocoaLumberjack/Swift、ThinkingSDK、UMCommon、UMDevice、UMAPM、UMABTest、Adjust、Adjust/AdjustGoogleOdm、BDASignalSDK、TikTokBusinessSDK、Firebase/RemoteConfig、Firebase/Analytics、Firebase/Core。",
+      "summary": "扫描到 14 个 Pod：CocoaLumberjack/Swift、ThinkingSDK、UMCommon、UMDevice、UMAPM、UMABTest、GoogleMobileAdsMediationFacebook、Adjust、Adjust/AdjustGoogleOdm、BDASignalSDK、TikTokBusinessSDK、Firebase/RemoteConfig、Firebase/Analytics、Firebase/Core。",
       "source": "Podfile",
       "children": [
         {
@@ -789,16 +813,22 @@ export const petChatSdkMindMap: MindMapNode = {
           "source": "Podfile:43"
         },
         {
+          "id": "googlemobileadsmediationfacebook",
+          "title": "GoogleMobileAdsMediationFacebook",
+          "summary": "由 Podfile 声明集成。",
+          "source": "Podfile:47"
+        },
+        {
           "id": "adjust",
           "title": "Adjust 5.5.0",
           "summary": "由 Podfile 声明集成。",
-          "source": "Podfile:45"
+          "source": "Podfile:50"
         },
         {
           "id": "adjust-adjustgoogleodm",
           "title": "Adjust/AdjustGoogleOdm",
           "summary": "由 Podfile 声明集成。",
-          "source": "Podfile:46"
+          "source": "Podfile:51"
         },
         {
           "id": "bdasignalsdk",
@@ -1153,7 +1183,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "module": "启动",
     "defaultValue": "true",
     "feature": "1.0.9 新版引导页顺序配置（JSON 数组字符串）。",
-    "triggerLocation": "PetChat/Module/Launch/PCLaunchVC.swift:493",
+    "triggerLocation": "PetChat/Module/Launch/PCLaunchVC.swift:494",
     "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1607"
   }
 ];
@@ -1675,7 +1705,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Main_Page_Show",
     "module": "主导航",
     "trigger": "isHomeVisible: isVisible, isPaywallPending: isPaywallPending, defaults: .standard) else { return } PCReport.report(withEvent: Eve…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:582",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:583",
     "params": "Country",
     "target": "Thinking/Firebase"
   },
@@ -1683,7 +1713,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Page_Show",
     "module": "主导航",
     "trigger": "meter index: 当前展示 tab 的索引。 private func reportPageShow(for index: Int) { guard let pageName = pageShowName(for: index) else { ret…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:592",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:593",
     "params": "pageName, time",
     "target": "Thinking/Firebase"
   },
@@ -1763,23 +1793,23 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "ATT_Reject",
     "module": "公共能力",
     "trigger": "e: .adjust, token: \"bn92oo\", key: \"ATT_Success\")) PCReport.report(withEvent: Event(type: .other, key: \"ATT_Success\")) } else { PC…",
-    "location": "PetChat/Common/Tool/PCFileTool.swift:223",
+    "location": "PetChat/Common/Tool/PCFileTool.swift:243",
     "params": "-",
     "target": "Thinking/Firebase"
   },
   {
     "id": "ATT_Show",
     "module": "公共能力",
-    "trigger": "return } hasRequestedTrackingPermission = true let status = ATTrackingManager.trackingAuthorizationStatus switch status { case .n…",
-    "location": "PetChat/Common/Tool/PCFileTool.swift:214",
+    "trigger": "} hasRequestedTrackingPermission = true let status = ATTrackingManager.trackingAuthorizationStatus switch status { case .notDeter…",
+    "location": "PetChat/Common/Tool/PCFileTool.swift:224",
     "params": "-",
-    "target": "Adjust"
+    "target": "Thinking/Firebase"
   },
   {
     "id": "ATT_Success",
     "module": "公共能力",
-    "trigger": "tatus NotificationCenter.default.post(name: .pcTrackingAuthorizationDidChange, object: nil) if status == .authorized { PCReport.r…",
-    "location": "PetChat/Common/Tool/PCFileTool.swift:220, PetChat/Common/Tool/PCFileTool.swift:221",
+    "trigger": "hange, object: nil) PCEngagementCenter.shared.startAfterATT() } if status == .authorized { PCReport.report(withEvent: Event(type:…",
+    "location": "PetChat/Common/Tool/PCFileTool.swift:240, PetChat/Common/Tool/PCFileTool.swift:241",
     "params": "-",
     "target": "Adjust"
   },
@@ -2024,10 +2054,42 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "target": "Thinking/Firebase"
   },
   {
+    "id": "Sub_Click",
+    "module": "公共能力",
+    "trigger": "nc report( withEvent event: Event, file: StaticString = #fileID, function: StaticString = #function, line: UInt = #line ) { var e…",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:51, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2633, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:788, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:324",
+    "params": "-",
+    "target": "Thinking/Firebase + Adjust"
+  },
+  {
+    "id": "Sub_Close",
+    "module": "公共能力",
+    "trigger": "file: StaticString = #fileID, function: StaticString = #function, line: UInt = #line ) { var event = event switch event.key { cas…",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:52, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2675",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
+    "id": "Sub_Show",
+    "module": "公共能力",
+    "trigger": "- line: 调用行号（默认自动注入） static func report( withEvent event: Event, file: StaticString = #fileID, function: StaticString = #function…",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:51, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:3038, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:607",
+    "params": "-",
+    "target": "Thinking/Firebase + Adjust"
+  },
+  {
+    "id": "Sub_Success",
+    "module": "公共能力",
+    "trigger": "function: StaticString = #function, line: UInt = #line ) { var event = event switch event.key { case PCAdjustEventID.subShow.rawV…",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:52, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2710",
+    "params": "-",
+    "target": "Thinking/Firebase"
+  },
+  {
     "id": "Loading_Show",
     "module": "启动",
     "trigger": "ert.addAction(retryAction) present(alert, animated: true) } override func viewDidAppear(_ animated: Bool) { super.viewDidAppear(a…",
-    "location": "PetChat/Module/Launch/PCLaunchVC.swift:406",
+    "location": "PetChat/Module/Launch/PCLaunchVC.swift:407",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3083,7 +3145,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "animation_timeout",
     "module": "订阅",
     "trigger": "tExposure < 24 * 60 * 60 } /// 上报订阅优惠弹窗动画加载失败。 /// /// - Parameter reason: 失败原因，字段值与飞书埋点表保持一致。 func reportSubOfferPopupAnimationT…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2451",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2474",
     "params": "failReason",
     "target": "Thinking/Firebase"
   },
@@ -3099,7 +3161,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Restore_Fail",
     "module": "订阅",
     "trigger": "CLocal(str: \"vip.restore.success\"), duration: 1) if !dismissPetTalkPaywallIfNeeded(with: .subscribed) { dismissPaywallIfNeeded() …",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:850",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:873",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3107,7 +3169,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Restore_Success",
     "module": "订阅",
     "trigger": "PCVIPViewModel.PCVIPPurchaseOutcome) {} /// 所有常规订阅页共用恢复结果展示，并保留恢复成功/失败埋点。 private func vipDidCompleteRestore(_ outcome: PCVIPView…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:843",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:866",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3136,42 +3198,10 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "target": "Thinking/Firebase"
   },
   {
-    "id": "Sub_Click",
-    "module": "订阅",
-    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2610, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:788, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:324",
-    "params": "-",
-    "target": "Thinking/Firebase + Adjust"
-  },
-  {
-    "id": "Sub_Close",
-    "module": "订阅",
-    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2652",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
-    "id": "Sub_Show",
-    "module": "订阅",
-    "trigger": "o: &param) appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &par…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:3015, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:607",
-    "params": "-",
-    "target": "Thinking/Firebase + Adjust"
-  },
-  {
-    "id": "Sub_Success",
-    "module": "订阅",
-    "trigger": "appendPetTalkAnalyticsParamsIfNeeded(context: context, to: &param) appendSubOfferPopupAnalyticsParamsIfNeeded(to: &param) param.m…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2687",
-    "params": "-",
-    "target": "Thinking/Firebase"
-  },
-  {
     "id": "Use_Parametert_Fail",
     "module": "远端配置",
     "trigger": "ParamKey.time.rawValue: seconds] let eventKey: String if let failureReason { param[PCAdjustEventParamKey.platform.rawValue] = pla…",
-    "location": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:253",
+    "location": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:256",
     "params": "-",
     "target": "Thinking/Firebase"
   }
