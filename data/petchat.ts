@@ -41,7 +41,7 @@ export const petChatStats = [
   },
   {
     "label": "下发参数",
-    "value": "40"
+    "value": "44"
   }
 ];
 
@@ -866,6 +866,38 @@ export const petChatSdkMindMap: MindMapNode = {
 };
 
 export const petChatRemoteParameters: PetChatRemoteParameter[] = [
+  {
+    "key": "OS_ads_page",
+    "module": "公共能力",
+    "defaultValue": "见解析代码",
+    "feature": "开屏广告的开关、等待时间和曝光间隔共用一个 JSON 参数。",
+    "triggerLocation": "PetChat/Common/Managers/AppOpenAds/PCAppOpenAdPolicy.swift:12",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:14"
+  },
+  {
+    "key": "ads_id",
+    "module": "公共能力",
+    "defaultValue": "见解析代码",
+    "feature": "远端配置 ads_id，由 PCRemoteConfigKeys.adIDs 声明。",
+    "triggerLocation": "PetChat/Common/Managers/AppOpenAds/PCAppOpenAdPolicy.swift:21",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:15"
+  },
+  {
+    "key": "Petchat_Activity_Config",
+    "module": "公共能力",
+    "defaultValue": "见解析代码",
+    "feature": "实时活动与本地通知各自使用独立的在线策略。",
+    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:154",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:18"
+  },
+  {
+    "key": "Petchat_Notice_Config",
+    "module": "公共能力",
+    "defaultValue": "见解析代码",
+    "feature": "远端配置 Petchat_Notice_Config，由 PCRemoteConfigKeys.noticeConfig 声明。",
+    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:280",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:19"
+  },
   {
     "key": "Demo_Key",
     "module": "公共能力",
