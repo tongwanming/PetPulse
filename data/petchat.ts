@@ -887,7 +887,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "module": "公共能力",
     "defaultValue": "见解析代码",
     "feature": "实时活动与本地通知各自使用独立的在线策略。",
-    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:154",
+    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:152",
     "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:18"
   },
   {
@@ -895,7 +895,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "module": "公共能力",
     "defaultValue": "见解析代码",
     "feature": "远端配置 Petchat_Notice_Config，由 PCRemoteConfigKeys.noticeConfig 声明。",
-    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:280",
+    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:293",
     "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:19"
   },
   {
