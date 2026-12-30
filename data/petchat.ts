@@ -41,7 +41,7 @@ export const petChatStats = [
   },
   {
     "label": "下发参数",
-    "value": "44"
+    "value": "45"
   }
 ];
 
@@ -883,20 +883,28 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:15"
   },
   {
+    "key": "facebook_id",
+    "module": "远端配置",
+    "defaultValue": "见解析代码",
+    "feature": "仅由在线参数提供的 Facebook 初始化信息。",
+    "triggerLocation": "PetChat/Common/Managers/PCFacebookSDK.swift:48, PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:89",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:18"
+  },
+  {
     "key": "Petchat_Activity_Config",
     "module": "公共能力",
     "defaultValue": "见解析代码",
     "feature": "实时活动与本地通知各自使用独立的在线策略。",
-    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:152",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:18"
+    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:148",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:21"
   },
   {
     "key": "Petchat_Notice_Config",
     "module": "公共能力",
     "defaultValue": "见解析代码",
     "feature": "远端配置 Petchat_Notice_Config，由 PCRemoteConfigKeys.noticeConfig 声明。",
-    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:293",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:19"
+    "triggerLocation": "PetChat/Common/Managers/Engagement/PCEngagementCenter.swift:289",
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigKeys.swift:22"
   },
   {
     "key": "Demo_Key",
@@ -904,7 +912,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "false / defaultPetTalkTrialConfig.freeTrialCount",
     "feature": "Demo Key：用于验证“参数下发 + 解析层”链路是否打通。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1009"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:943"
   },
   {
     "key": "pet_magic_free_trial_count",
@@ -912,7 +920,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "1",
     "feature": "Pet Magic：免费试用次数（默认 1）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1174, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1196"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1108, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1130"
   },
   {
     "key": "pet_talk_free_trial_count",
@@ -920,7 +928,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "false / defaultPetTalkTrialConfig.freeTrialCount",
     "feature": "Pet Talk：免费试用配置。  兼容两种下发方式： 1）旧版直接下发整数字符串； 2）1.0.9 起下发 JSON（内含 `free_trial_count` / `emotion_free_trial_count`）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1020"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:954"
   },
   {
     "key": "pet_talk_attract_voice_config",
@@ -928,7 +936,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "fallbackEmotion / defaultPetTalkTrialConfig.freeTrialCount",
     "feature": "Pet Talk：实时视频吸引声资源配置。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1069"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1003"
   },
   {
     "key": "attract_voice_free_count",
@@ -936,7 +944,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "2",
     "feature": "Pet Talk：实时视频吸引声永久累计免费次数（默认 2）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1092"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1026"
   },
   {
     "key": "emotion_free_trial_count",
@@ -944,7 +952,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "false / defaultPetTalkTrialConfig.freeTrialCount",
     "feature": "Pet Talk：情绪翻译免费次数（兼容独立 key 的兜底读取）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1031, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1050"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:965, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:984"
   },
   {
     "key": "pet_talk_guide_config",
@@ -952,7 +960,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "0",
     "feature": "Pet Talk：首页引导开关（默认 0）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1098"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1032"
   },
   {
     "key": "local_audio_detection_enabled",
@@ -960,7 +968,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "false",
     "feature": "Pet Talk：客户端本地音频静音检测开关（默认 false）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1104"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1038"
   },
   {
     "key": "pettalk_memories_enable",
@@ -968,7 +976,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true",
     "feature": "Pet Talk：回忆模块展示开关（默认 true）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1110"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1044"
   },
   {
     "key": "translation_result_page_version",
@@ -976,7 +984,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "2 / true",
     "feature": "Pet Talk：翻译结果页 A/B 版本，只接受 `old` / `new`。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1117"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1051"
   },
   {
     "key": "talk_feedback_auto_config",
@@ -984,7 +992,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true / false",
     "feature": "Pet Talk：翻译结果反馈弹窗自动展示开关与频率。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1127, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1132"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1061, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1066"
   },
   {
     "key": "pet_magic_subscribe_mode",
@@ -992,7 +1000,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "0",
     "feature": "Pet Magic：订阅模式（默认 0，可直接下发 0/1，也可下发 1.0.9 打包 JSON）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1161, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1167"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1095, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1101"
   },
   {
     "key": "high_quality",
@@ -1000,7 +1008,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "defaultPetMagicConfig.subscribeMode / defaultPetMagicConfig.freeTrialCount",
     "feature": "Pet Magic：高清保存次数/开关（1.0.9 业务配置）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1181, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1203"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1115, PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1137"
   },
   {
     "key": "pet_sounds_free_trial_count",
@@ -1008,7 +1016,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "5",
     "feature": "Pet Sounds：免费试用次数（默认 5）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1212"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1146"
   },
   {
     "key": "pet_sounds_subscribe_mode",
@@ -1016,7 +1024,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "0",
     "feature": "Pet Sounds：订阅模式（默认 0）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1218"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1152"
   },
   {
     "key": "Pet_sounds_rating_guide",
@@ -1024,7 +1032,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "4",
     "feature": "Pet Sounds：播放完成第几次后触发评分引导（默认 4）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1224"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1158"
   },
   {
     "key": "pet_game_free_game_list",
@@ -1032,7 +1040,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "defaultPetMagicConfig.highQualityCount / 5",
     "feature": "Pet Game：免费用户可进入的游戏 ID 列表。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1230"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1164"
   },
   {
     "key": "pet_game_free_play_times_per_day",
@@ -1040,7 +1048,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "5 / 0",
     "feature": "Pet Game：免费用户每日可正式开始游戏的次数。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1235"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1169"
   },
   {
     "key": "rating_prompt_type",
@@ -1048,7 +1056,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "defaultPetGameConfig.freeGameList / defaultPetGameConfig.freePlayTimesPerDay",
     "feature": "评分引导样式：`system` 为系统评分弹窗，`custom` 为自定义评分弹窗。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1261"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1195"
   },
   {
     "key": "petthought_free_trial_count",
@@ -1056,7 +1064,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "3",
     "feature": "Pet Thoughts：免费试用次数（默认 3）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1273"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1207"
   },
   {
     "key": "pet_thought_free_trial_count",
@@ -1064,7 +1072,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "defaultPetGameConfig.freePlayTimesPerDay / return \"system\"",
     "feature": "Pet Thoughts：免费试用次数旧版 key 兼容。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1274"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1208"
   },
   {
     "key": "petthought_default_free_style",
@@ -1072,7 +1080,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "免费风格（默认",
     "feature": "Pet Thoughts：非订阅用户默认免费风格（默认 real_insight）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1282"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1216"
   },
   {
     "key": "petthought_share_qr_url",
@@ -1080,7 +1088,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "return \"system\" / 3",
     "feature": "Pet Thoughts：分享图二维码落地页 URL（支持 `{style_name}` 占位符）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1290"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1224"
   },
   {
     "key": "ai_vet_free_trial_count",
@@ -1088,7 +1096,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "1",
     "feature": "AI Health Assistant：免费试用次数（默认 1）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1313"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1247"
   },
   {
     "key": "subscribe_page_type",
@@ -1096,7 +1104,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "0",
     "feature": "订阅页类型（默认 0）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1319"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1253"
   },
   {
     "key": "sub_offer_popup",
@@ -1104,7 +1112,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "见解析代码",
     "feature": "首次进入订阅页的优惠弹窗配置（V1.1.7）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1718"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1630"
   },
   {
     "key": "Promote_Sub_Group",
@@ -1112,7 +1120,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "见解析代码",
     "feature": "买量用户订阅分组配置（JSON 数组字符串）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1401"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1341"
   },
   {
     "key": "Organic_Sub_Group",
@@ -1120,7 +1128,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "见解析代码",
     "feature": "自然用户订阅分组配置（JSON 数组字符串）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1409"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1349"
   },
   {
     "key": "Sub_PageD_Group",
@@ -1128,7 +1136,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "见解析代码",
     "feature": "D 版订阅页展示配置（商品位数量、折算价格单位与节省率口径）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1416"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1356"
   },
   {
     "key": "Sub_PageAB_Display_Group",
@@ -1136,7 +1144,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "见解析代码",
     "feature": "A/B 版订阅页价格展示配置（折算开关与周/月/年展示单位）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1434"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1374"
   },
   {
     "key": "Grouping",
@@ -1144,7 +1152,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "1 / 0",
     "feature": "独立 Grouping 分组事件参数。  - Note: 运营配置 value（如 `A`）后，客户端需上报 `Grouping_A`。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1328"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1262"
   },
   {
     "key": "Grouping_X",
@@ -1152,31 +1160,31 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "1 / 0",
     "feature": "Grouping 参数兼容命名。  - Note: 部分文档以 `Grouping_X` 描述该参数，这里兼容一次旧命名读取。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1334"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1268"
   },
   {
     "key": "Main_Page_Show",
     "module": "公共能力",
-    "defaultValue": "1 / 0",
+    "defaultValue": "见解析代码",
     "feature": "首页首次展示目标页配置。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1341"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1310"
   },
   {
     "key": "store_entry_config",
     "module": "公共能力",
-    "defaultValue": "0",
+    "defaultValue": "1 / 0",
     "feature": "商城入口配置（JSON 对象字符串）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1349"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1275"
   },
   {
     "key": "store_products_config",
     "module": "公共能力",
-    "defaultValue": "见解析代码",
+    "defaultValue": "0",
     "feature": "商城商品列表配置（JSON 对象字符串）。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1357"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1283"
   },
   {
     "key": "boarding_enabled",
@@ -1184,7 +1192,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true",
     "feature": "引导页总开关：首次启动是否展示 `PCGuideVC`。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1583"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1496"
   },
   {
     "key": "boarding_first",
@@ -1192,7 +1200,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true",
     "feature": "旧版引导页第 1 页是否展示。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1589"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1502"
   },
   {
     "key": "boarding_second",
@@ -1200,7 +1208,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true",
     "feature": "旧版引导页第 2 页是否展示。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1595"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1508"
   },
   {
     "key": "boarding_third",
@@ -1208,7 +1216,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true",
     "feature": "旧版引导页第 3 页是否展示。",
     "triggerLocation": "未扫描到业务触发点",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1601"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1514"
   },
   {
     "key": "boarding_page_show",
@@ -1216,7 +1224,7 @@ export const petChatRemoteParameters: PetChatRemoteParameter[] = [
     "defaultValue": "true",
     "feature": "1.0.9 新版引导页顺序配置（JSON 数组字符串）。",
     "triggerLocation": "PetChat/Module/Launch/PCLaunchVC.swift:494",
-    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1607"
+    "parseLocation": "PetChat/Common/Managers/RemoteConfig/PCAppRemoteConfig.swift:1520"
   }
 ];
 
@@ -2089,7 +2097,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Sub_Click",
     "module": "公共能力",
     "trigger": "nc report( withEvent event: Event, file: StaticString = #fileID, function: StaticString = #function, line: UInt = #line ) { var e…",
-    "location": "PetChat/Common/Tool/PCReportTool.swift:51, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2633, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:788, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:324",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:51, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2634, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:789, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:324",
     "params": "-",
     "target": "Thinking/Firebase + Adjust"
   },
@@ -2097,7 +2105,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Sub_Close",
     "module": "公共能力",
     "trigger": "file: StaticString = #fileID, function: StaticString = #function, line: UInt = #line ) { var event = event switch event.key { cas…",
-    "location": "PetChat/Common/Tool/PCReportTool.swift:52, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2675",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:52, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2676",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -2105,7 +2113,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Sub_Show",
     "module": "公共能力",
     "trigger": "- line: 调用行号（默认自动注入） static func report( withEvent event: Event, file: StaticString = #fileID, function: StaticString = #function…",
-    "location": "PetChat/Common/Tool/PCReportTool.swift:51, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:3038, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:607",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:51, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:3039, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:608",
     "params": "-",
     "target": "Thinking/Firebase + Adjust"
   },
@@ -2113,7 +2121,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Sub_Success",
     "module": "公共能力",
     "trigger": "function: StaticString = #function, line: UInt = #line ) { var event = event switch event.key { case PCAdjustEventID.subShow.rawV…",
-    "location": "PetChat/Common/Tool/PCReportTool.swift:52, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2710",
+    "location": "PetChat/Common/Tool/PCReportTool.swift:52, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2711",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3177,7 +3185,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "animation_timeout",
     "module": "订阅",
     "trigger": "tExposure < 24 * 60 * 60 } /// 上报订阅优惠弹窗动画加载失败。 /// /// - Parameter reason: 失败原因，字段值与飞书埋点表保持一致。 func reportSubOfferPopupAnimationT…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2474",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:2475",
     "params": "failReason",
     "target": "Thinking/Firebase"
   },
@@ -3185,7 +3193,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Restore_Click",
     "module": "订阅",
     "trigger": "get.pcUsePortraitPresentation() present(target, animated: true) } /// 恢复购买。 func restoreVIP(placement: String? = nil) { guard beg…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:824",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:825",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3193,7 +3201,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Restore_Fail",
     "module": "订阅",
     "trigger": "CLocal(str: \"vip.restore.success\"), duration: 1) if !dismissPetTalkPaywallIfNeeded(with: .subscribed) { dismissPaywallIfNeeded() …",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:873",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:874",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3201,7 +3209,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Restore_Success",
     "module": "订阅",
     "trigger": "PCVIPViewModel.PCVIPPurchaseOutcome) {} /// 所有常规订阅页共用恢复结果展示，并保留恢复成功/失败埋点。 private func vipDidCompleteRestore(_ outcome: PCVIPView…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:866",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:867",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3217,7 +3225,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Sub_Agree_Show",
     "module": "订阅",
     "trigger": "et self else { return } agreementView?.setSelected(true) self.performPaywallPurchase(productID: confirmedProductID) } guard didPr…",
-    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:780, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:332, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:386",
+    "location": "PetChat/Module/VIP/VC/PCVIPBaseVC.swift:781, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:332, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:386",
     "params": "-",
     "target": "Thinking/Firebase + Adjust"
   },
@@ -3225,7 +3233,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Sub_Agree_Success",
     "module": "订阅",
     "trigger": "} @objc private func buttonClick() { guard agreementState.isConfirmed else { return } dismissAnimation { [weak self] in guard let…",
-    "location": "PetChat/Module/VIP/VC/PCAgreementPopupViewController.swift:243, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:261, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:339, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:392",
+    "location": "PetChat/Module/VIP/VC/PCAgreementPopupViewController.swift:243, PetChat/Module/VIP/VC/PCVIPBaseVC.swift:262, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:339, PetChat/Module/VIP/VC/PCVIPCustomViewController.swift:392",
     "params": "-",
     "target": "Thinking/Firebase"
   },
@@ -3233,7 +3241,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Use_Parametert_Fail",
     "module": "远端配置",
     "trigger": "ParamKey.time.rawValue: seconds] let eventKey: String if let failureReason { param[PCAdjustEventParamKey.platform.rawValue] = pla…",
-    "location": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:256",
+    "location": "PetChat/Common/Managers/RemoteConfig/PCRemoteConfigCenter.swift:269",
     "params": "-",
     "target": "Thinking/Firebase"
   }

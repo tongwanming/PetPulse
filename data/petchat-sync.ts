@@ -1,10 +1,10 @@
 export const petChatSyncInfo = {
   "sourceRoot": "/Users/xiaomao822/Desktop/git/petchat/PetChat",
   "branch": "dev_1.2.2",
-  "commit": "37aa72c23a7fe618c7513c8bccb9e9827c4d4fbf",
-  "shortCommit": "37aa72c",
-  "subject": "fix(vip):修复订阅页 E 插图渐变断层和 F 气泡宽度自适应问题",
-  "committedAt": "2026-12-29 19:07:01 +0800",
-  "syncedAt": "2026-12-29T11:07:01.713Z",
+  "commit": "1bfc027070477005f3ac8602a88ae30e4d9865a5",
+  "shortCommit": "1bfc027",
+  "subject": "feat:补齐1.2.2商业化需求并适配实时活动半透明背景",
+  "committedAt": "2026-12-30 15:05:25 +0800",
+  "syncedAt": "2026-12-30T07:05:26.340Z",
   "hasUncommittedChanges": true
 } as const;
