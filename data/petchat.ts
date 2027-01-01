@@ -1737,7 +1737,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Click_Bottom_Button",
     "module": "主导航",
     "trigger": "y = 0 tabBar.layer.shadowOffset = .zero tabBar.layer.shadowRadius = 0 tabBar.layer.shadowPath = nil } func handleTabDidSwitch(fro…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:460",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:461",
     "params": "type",
     "target": "Thinking/Firebase"
   },
@@ -1745,7 +1745,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Main_Page_Show",
     "module": "主导航",
     "trigger": "isHomeVisible: isVisible, isPaywallPending: isPaywallPending, defaults: .standard) else { return } PCReport.report(withEvent: Eve…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:583",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:584",
     "params": "Country",
     "target": "Thinking/Firebase"
   },
@@ -1753,7 +1753,7 @@ export const petChatAnalyticsEvents: PetChatAnalyticsEvent[] = [
     "id": "Page_Show",
     "module": "主导航",
     "trigger": "meter index: 当前展示 tab 的索引。 private func reportPageShow(for index: Int) { guard let pageName = pageShowName(for: index) else { ret…",
-    "location": "PetChat/Module/MainTab/PCTabBarController.swift:593",
+    "location": "PetChat/Module/MainTab/PCTabBarController.swift:594",
     "params": "pageName, time",
     "target": "Thinking/Firebase"
   },
