@@ -1,10 +1,10 @@
 export const petChatSyncInfo = {
   "sourceRoot": "/Users/xiaomao822/Desktop/git/petchat/PetChat",
   "branch": "dev_1.2.2",
-  "commit": "fdfece49e76b0b77a63b76596c330e1bb78a9e7e",
-  "shortCommit": "fdfece4",
-  "subject": "fix(v120):避免次数弹窗覆盖翻译引导",
-  "committedAt": "2027-01-01 22:03:14 +0800",
-  "syncedAt": "2027-01-01T14:03:15.004Z",
+  "commit": "c87575920ddd858ee52a0c8004a9b1e0b4ecbcdc",
+  "shortCommit": "c875759",
+  "subject": "打包提交：TestFlight 1.2.2(16)",
+  "committedAt": "2027-01-01 22:16:32 +0800",
+  "syncedAt": "2027-01-01T14:16:33.064Z",
   "hasUncommittedChanges": false
 } as const;
